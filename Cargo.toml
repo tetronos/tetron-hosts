@@ -32,7 +32,7 @@ libc = "0.2"
 
 [dev-dependencies]
 # Only needed to construct a fake EndpointId in sync.rs's own unit tests
-# (NetworkStatus/PeerStatus carry tetron-proto's iroh::EndpointId type
+# (NetworkStatus/PeerStatus carry tetron-proto's iroh_base::EndpointId type
 # directly) -- version left unpinned so Cargo's resolver unifies it with
 # whatever tetron-proto itself pulls in.
-iroh = "1"
+iroh-base = { version = "1", features = ["key"] }
