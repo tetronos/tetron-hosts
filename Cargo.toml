@@ -16,7 +16,7 @@ path = "src/main.rs"
 # tetron-webui/tetron-systray's own Cargo.toml: the real compatibility
 # risk is which *binaries* are running together, and tetron-proto's wire
 # types already use #[serde(default)] consistently for exactly that reason.
-tetron-proto = { git = "https://github.com/tetronos/tetron" }
+tetron-proto = { git = "https://github.com/tetronos/tetron", tag = "v0.17.0" }
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
 anyhow = "1"
 clap = { version = "4", features = ["derive"] }
