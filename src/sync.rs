@@ -249,8 +249,8 @@ mod tests {
     use std::net::{Ipv4Addr, Ipv6Addr};
     use tetron_proto::ipc::{NetworkRole, PeerStatus};
 
-    fn fake_endpoint_id() -> iroh::EndpointId {
-        iroh::SecretKey::generate().public()
+    fn fake_endpoint_id() -> iroh_base::EndpointId {
+        iroh_base::SecretKey::generate().public()
     }
 
     fn fake_network(name: &str, my_hostname: Option<&str>) -> NetworkStatus {
@@ -269,6 +269,7 @@ mod tests {
                 hostname: Some("node1".to_string()),
                 connection: None,
                 is_coordinator: false,
+                last_seen: None,
             }],
             tun_name: String::new(),
             nuke_proposals: vec![],
